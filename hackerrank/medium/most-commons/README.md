@@ -1,4 +1,4 @@
-# List Comprehensions
+# Company Logo
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -39,16 +39,30 @@ If the occurrence count is the same, sort the characters in alphabetical order.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-10-22T13:35:52.281Z  
+**Submitted:** 2026-12-08T11:43:36.085Z  
 
 ```py
+#!/bin/python3
+
+import math
+import os
+import random
+import re
+import sys
+
+
+
 if __name__ == '__main__':
-    x = int(input())
-    y = int(input())
-    z = int(input())
-    n = int(input())
-    res = [[i, j, k] for i in range(x+1) for j in range(y+1) for k in range(z+1) if i + j + k != n]
-    print(res)
+    s = input()
+    dic = {}
+    for char in s:
+        dic[char] = dic.get(char, 0 ) + 1
+    count = 0
+    final = sorted(dic.items(), key = lambda x: (-x[1], x[0]))
+    for c in final:
+        if count < 3:
+            print(*c)
+            count += 1
 
 ```
 
