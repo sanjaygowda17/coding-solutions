@@ -1,4 +1,4 @@
-# Print Function
+# Power - Mod Power
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-green)
 
@@ -63,13 +63,15 @@ $2 \le m \le 1000$
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-09-30T13:47:29.735Z  
+**Submitted:** 2026-12-24T13:10:58.011Z  
 
 ```py
-if __name__ == '__main__':
-    n = int(input())
-    for i in range(1, n + 1):
-        print(i, end='')
+# Enter your code here. Read input from STDIN. Print output to STDOUT
+a = int(input())
+b = int(input())
+c = int(input())
+print(pow(a,b))
+print(pow(a,b,c))
 
 ```
 
